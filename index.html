@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title> Cibus Regnae </title>
+        <style>
+            *{
+                box-sizing: border-box;
+                object-fit: contain;
+            }
+            html, body {
+                width: 100%;
+                
+            }
+            .header{
+                display: grid;
+                grid-template-columns: auto 1fr auto;
+                align-items: center;
+                padding: 20px 60px;
+                border-bottom: 1px solid #eee;
+                background: var(--lux-black);
+                color: var(--lux-ivory);
+                border-bottom: 1px solid rgba(255,255,255,0.05);
+            }
+          .hero{
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                height: auto;
+                background: linear-gradient(to bottom, #ffffff, #f1dfe9);
+                padding-bottom: 40px;
+                padding-top: 40px;
+            }
+            .hero-image{
+                max-height: 320px;
+                background: url("glass\ bottel.jpg") center / cover no-repeat;
+                object-fit: contain;
+            }
+            .her-text{
+                padding: 40px 20px;
+            }
+            .hero-text h1{
+                font-size: 60px;
+                font-weight: 900;}  
+        
+            .nav{
+                margin:  0 15px;
+                font-size: 14px;
+                text-transform: uppercase;
+                cursor: pointer;
+            }
+            .logo{
+                font-weight: 800;
+                font-size: 22px;
+                color: var(--lux-ivory);
+                letter-spacing: 1px;
+            }
+           
+            .categories{
+                 display: grid; 
+                 grid-template-columns: repeat( 1fr);
+                 gap: 20px;
+                 padding: 60px;
+            }
+            .category{
+                height: 300px;
+                background-size: cover;
+                background-position: center;
+                display: flex;
+                align-items: flex-end;
+                padding: 20px;
+                color: #000;
+                font-weight: bold;
+                object-fit: contain;
+            }
+            .footer{
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                padding: 60px;
+                background: #000;
+                font-size: 14px;
+                color: #eee;
+            }
+            .contact{
+                background: #fafafa;
+                padding: 80px 60px;
+                border-top: 1px solid #000;
+            }
+            .contact-inner {
+                max-width: 1200px;
+                margin: auto;
+                display: grid;
+                grid-template-columns: 1.5fr;
+                gap: 60px;
+                align-items: center;
+            }
+            /* LEFT TEXT */
+            .contact-text span{
+                font-size: 12px;
+                letter-spacing: 2px;
+                color: #777;
+            }
+            .contact-text h2 {
+                font-size: 36px ;
+                margin: 15px 0;
+            }
+            .contact-text p {
+                font-size: 15px;
+                color: #555;
+                max-width: 400px;
+            }
+            /* RIGHT ACTIONS */
+            .contact-actions {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+            .contact-card {
+                background: #fff;
+                border: 1px solid #eaeaea;
+                padding: 30px;
+                text-decoration: none;
+                color: #000;
+                transition: all 0.3s ease;
+            }
+            .contact-card h3 {
+                font-size: 18px;
+                margin-bottom: 10px;
+            }
+            .contact-card p {
+                font-size: 14px;
+                color: #666;
+            }
+            /* Hover = trust signal */
+            .contact-card:hover {
+                transform: translateY(-4px);
+                border-color: #000;
+            }
+            .contact, .location { 
+                background: #ffffff; color: #111;
+            }
+            .contact-card, .location-btnt.outline {
+                border-color: #ddd;
+            }
+            .contact-card:hover {
+                border-color: var(--lux-gold);
+            }
+            
+        </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo"> CIBUS REGINAE </div>
+        <nav class="nav">
+            <a href="#"></a>
+            <a href="#"></a>
+            <a href="#"></a>
+            <a href="#"></a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <span>Crafted for refined Living</span>
+            <h1>CIBUS REGINAE</h1>
+            <p>Timless home goods designed with precision.</p>
+            </div>
+            <div class="hero-image">
+                <img src="Logo.jpg"  alt="logo" width="150">
+            </div>
+        </section>
+        <section class="categories">
+            <p><div class="category"> Vacccum Flasks
+               <img src="Vaccum Flask..jpg" alt="vaccum flasks" width="200">
+            </div></p><br>
+            <p><div class="category"> Glass bottels
+                <img src="glass bottel.jpg" alt="glass bottels" width="200">
+            </div></p><br>
+            <p><div class="category"> Cocktail mixer
+                <img src="cocktile mixer 1.jpg" alt="cocktile mixer" width="200">
+            </div></p>
+            <p><div class="category">cocktail mixer
+                <img src="cocktail mixer 2.jpg" alt="cocktail mixer" width="200">
+                </div></p><br>
+                <p><div class="category">Beer glass
+                <img src="berr glass.jpg" alt="Beer glass" width="200">
+                </div></p><br>
+
+        </section>
+        <section class="contact">
+            <div class="contact-inner">
+            <div class="contact-text">
+                <span>NEED HELP?</span>
+                <h2>Contact Us</h2>
+                <p>
+                    Reach us instantly.
+                </p>
+            </div>
+            <div class="contact-actions">
+               <a href="https://wa.me/256792914593"
+                  target="_blank"
+                  class="contact-card Whatsapp">
+                <h3>Whatsapp</h3>
+                <p>Chat with us instantly</p>
+                </a>
+
+                <a href="tel:+256742777770"
+                   class="contact-card call">
+                <h3>Call Us</h3>
+                <p>Direct phone support</p>
+                </a>
+
+            </div>
+
+        </div>
+        </section>
+        <section class="Location">
+            <div class="location-inner">
+               <div class="location-info">
+                 <span> VISIT US</span>
+                 <h2>OUR LOCATION</h2>
+
+                 <p class="address"><pre>
+                    CIBUS REGINAE
+                    Ntinda-Kiwatule Road
+                    Next ti independent Hospital
+                    Kampala, Uganda.
+
+                 </pre> </p>
+                 <p class="hours"><pre>
+                   opening Hours:
+                   Mon-Sun.  8:00AM - 8:00 PM
+                 </pre></p>
+                 <div class="location-actions">
+                    <a href="https://www.google.com/maps?q=Ntinda+kiwatule+road+independent+Hospital"
+                       target="_blank"
+                       class="location-btn"
+                    > Open in Google Maps</a>
+
+                    <a href="tel:+256792914593"
+                       class="Location-btn outline"
+                    >Call Store</a>
+                </div>
+            </div>
+
+        
+             
+    
+    </div>
+</section>
+
+    </main>
+
+    <footer class="footer">
+        <div>
+        &copy; Cibusreginae
+        </div>
+        <div> 
+            <pre>
+             Ntinda- Kiwatule Rd.
+             Next to independent Hospital.
+            </pre>
+            </div>
+    </footer>
+
+
+
+</body>
+
+
+</html>
